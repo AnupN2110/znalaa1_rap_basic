@@ -1,0 +1,6 @@
+@EndUserText.label: 'Service definition for znalaa1_connection'
+define service Znalaa1_connection_sd {
+  expose ZNALAA1_CONNECTION;
+  expose ZNALAA1_flight;
+  expose znalaa1_carrier;
+}
